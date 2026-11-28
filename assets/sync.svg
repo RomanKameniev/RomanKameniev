@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48" role="img" aria-labelledby="title">
+  <title id="title">A batch of records syncs with a CRM</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { .batch { animation: send 5s ease-in-out infinite; } }
+    @keyframes send { from { transform: translateX(-82px); } 30%, to { transform: translateX(0); } }
+  </style>
+  <rect width="300" height="48" rx="8" fill="#161b22"/>
+  <g font-family="monospace" font-size="14" fill="#e6edf3"><text x="16" y="29">records</text><text x="242" y="29">CRM</text></g>
+  <path d="M89 24h141" stroke="#8493a3" stroke-dasharray="2 4"/>
+  <g class="batch" fill="#79c0ff"><rect x="177" y="18" width="9" height="12" rx="2"/><rect x="191" y="18" width="9" height="12" rx="2"/><rect x="205" y="18" width="9" height="12" rx="2"/></g>
+</svg>

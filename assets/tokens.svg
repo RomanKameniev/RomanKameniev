@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48" role="img" aria-labelledby="title">
+  <title id="title">Tokenizing the phrase natural language processing</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { .token { animation: mark 5s ease-in var(--delay, 0s) infinite backwards; } }
+    @keyframes mark { from { opacity: 0; } 10%, 80% { opacity: 1; } to { opacity: 0; } }
+  </style>
+  <rect width="300" height="48" rx="8" fill="#161b22"/>
+  <g fill="none" stroke="#d2a8ff">
+    <rect class="token" x="12" y="10" width="75" height="28" rx="4"/>
+    <rect class="token" x="94" y="10" width="84" height="28" rx="4" style="--delay:.4s"/>
+    <rect class="token" x="185" y="10" width="103" height="28" rx="4" style="--delay:.8s"/>
+  </g>
+  <g fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">
+    <text x="49" y="29">natural</text><text x="136" y="29">language</text><text x="236" y="29">processing</text>
+  </g>
+</svg>

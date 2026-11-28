@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="238" viewBox="0 0 428 238" role="img" aria-labelledby="title">
+  <title id="title">A grey cat works behind a monitor, then peeks at us as its workflow finishes</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .left, .right { animation: tap 8s ease-in-out infinite; }
+      .right { animation-delay: -.4s; }
+      .head { animation: peek 8s ease-in-out infinite; }
+      .pupils { animation: look-up 8s ease-in-out infinite; }
+      .progress { animation: complete 8s steps(4, end) infinite; }
+      .steam { animation: drift 3s ease-in-out infinite alternate; }
+    }
+    .head { transform-origin: 184px 112px; }
+    .pupils { transform: translate(2px, 3px); }
+    @keyframes peek {
+      0%, 62%, 98%, 100% { transform: none; }
+      75%, 86% { transform: translate(-21px, -5px) rotate(-8deg); }
+    }
+    @keyframes look-up {
+      0%, 62%, 98%, 100% { transform: translate(2px, 3px); }
+      72%, 88% { transform: none; }
+    }
+    @keyframes tap {
+      0%, 10%, 20%, 30%, 40%, 50%, 60%, 100% { transform: none; }
+      5%, 15%, 25%, 35%, 45%, 55% { transform: translateY(4px); }
+    }
+    @keyframes complete { from { transform: scaleX(0); } 60%, to { transform: scaleX(1); } }
+    @keyframes drift { from { transform: translateY(1px); opacity: .8; } to { transform: translateY(-4px); opacity: .4; } }
+  </style>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#19263c"/><stop offset="1" stop-color="#292444"/>
+    </linearGradient>
+    <clipPath id="steps"><rect class="progress" width="428" height="28"/></clipPath>
+    <g id="done">
+      <circle r="10" fill="#7ee787"/>
+      <path d="m-5 0 3 3 7-7" fill="none" stroke="#142b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="426" height="236" rx="14" fill="url(#night)" stroke="#586680"/>
+  <g transform="translate(16 16)">
+    <rect x="1" y="1" width="133" height="30" rx="6" fill="#101924" stroke="#55efdb" stroke-width="5" stroke-opacity=".18"/>
+    <rect x="1" y="1" width="133" height="30" rx="6" fill="none" stroke="#72e8d8"/>
+    <text x="67.5" y="21" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#aaffed">Roman de Prog</text>
+  </g>
+  <g transform="translate(428 0) scale(-1 1)">
+  <!-- Moonlit window behind the desk. -->
+  <rect x="21" y="20" width="79" height="81" rx="7" fill="#10192b" stroke="#455873" stroke-width="2"/>
+  <path d="M56 30a14 14 0 1 0 16 17A14 14 0 0 1 56 30" fill="#ffe1a3"/>
+  <path d="M34 59h4m-2-2v4m41 4h4m-2-2v4m5-37h3" stroke="#9bb6cf" stroke-linecap="round"/>
+  <path d="M22 79h78" stroke="#455873" stroke-width="3"/>
+  <path d="M12 161h404" stroke="#667089" stroke-width="2" stroke-linecap="round"/>
+  <g class="steam" fill="none" stroke="#d3dce6" stroke-width="1.7" stroke-linecap="round">
+    <path d="M62 128c5-6-4-7 0-13m8 13c6-7-3-9 2-17"/>
+  </g>
+  <path d="M79 138h5c9 0 8 13-5 13" fill="none" stroke="#dfa077" stroke-width="4"/>
+  <path d="M51 135h29v15q0 10-10 10h-9q-10 0-10-10z" fill="#dfa077"/>
+  <ellipse cx="65.5" cy="135" rx="14.5" ry="3.5" fill="#663f31" stroke="#f4c8a4" stroke-width="2"/>
+  <path d="M137 153q2-52 40-57h24q34 6 36 57z" fill="#247a7d" stroke="#122d42" stroke-width="3"/>
+  <g class="head">
+    <path d="M143 98q-6-20 1-37l2-30q1-8 9-4l22 10q11-3 23 0l19-11q7-3 8 6l1 25q12 18 7 39-12 24-44 25-32 0-48-23z" fill="#469e9a" stroke="#14364a" stroke-width="3"/>
+    <path d="m153 55 1-19 18 11m31 0 16-11 1 21" fill="#226367"/>
+    <path d="M152 79q0-29 34-31 35 0 38 29 2 28-35 33-35-2-37-31z" fill="#a5a7ad"/>
+    <path d="m178 51 3 8m6-9 1 9m9-8-2 7" fill="none" stroke="#737782" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="#fff1d2"><ellipse cx="174" cy="74" rx="8" ry="9"/><ellipse cx="201" cy="74" rx="8" ry="9"/></g>
+    <g class="pupils" fill="#233344"><ellipse cx="174" cy="74" rx="3.5" ry="5"/><ellipse cx="201" cy="74" rx="3.5" ry="5"/></g>
+    <path d="m184 84 9 0-4.5 5z" fill="#b87988"/>
+    <path d="M188.5 89q-2 6-7 4m7-4q3 6 8 4m-28-7-15-3m15 7-15 2m53-6 15-4m-15 8 15 1" fill="none" stroke="#484b54" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <path d="m166 116-3 14m21-13 2 12" stroke="#b1e3d3" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m121 147 90 0 9 10h-111z" fill="#394959" stroke="#879aaa" stroke-width="2"/>
+  <path d="M123 152h79" stroke="#9db0bd" stroke-width="2" stroke-dasharray="4 3"/>
+  <g fill="#a5a7ad" stroke="#484b54" stroke-width="1.5">
+    <path class="left" d="M139 145q0-12 11-11 13 1 12 12-10 5-23-1z"/>
+    <path class="right" d="M176 145q0-12 11-11 13 1 12 12-10 5-23-1z"/>
+  </g>
+  <!-- The rear panel is in the foreground; the display and keyboard face the cat. -->
+  <path d="M249 123v30m-20 5h40" fill="none" stroke="#879aaa" stroke-width="6" stroke-linecap="round"/>
+  <path d="m186 86 135-7q5 0 5 5v50q0 5-5 5l-135 4q-5 0-5-5V92q0-5 5-6z" fill="#344454" stroke="#94a7ba" stroke-width="2.5"/>
+  <path d="m198 95 43-2m-43 6 43-2" stroke="#162633" stroke-width="2" stroke-linecap="round"/>
+  <path d="m244 119 11-.5v24l-11 .5z" fill="#637687"/>
+  </g>
+  <path d="M16 175h396" stroke="#455873"/>
+  <g transform="translate(0 182)">
+    <path d="M53 14h321" stroke="#8392a7" stroke-width="2"/>
+    <g fill="#19263c" stroke="#a9b5c3" stroke-width="2">
+      <circle cx="53" cy="14" r="9"/><circle cx="160" cy="14" r="9"/>
+      <circle cx="267" cy="14" r="9"/><circle cx="374" cy="14" r="9"/>
+    </g>
+    <g clip-path="url(#steps)">
+      <use href="#done" x="53" y="14"/><use href="#done" x="160" y="14"/>
+      <use href="#done" x="267" y="14"/><use href="#done" x="374" y="14"/>
+    </g>
+    <g font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="middle">
+      <text x="53" y="40">Analyze</text><text x="160" y="40">Prepare</text>
+      <text x="267" y="40">Build</text><text x="374" y="40">Ship</text>
+    </g>
+  </g>
+</svg>

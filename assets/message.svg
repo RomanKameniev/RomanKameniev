@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48" role="img" aria-labelledby="title">
+  <title id="title">Send a message from draft to inbox</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { .mail { animation: deliver 5s ease-in-out infinite; } }
+    @keyframes deliver { from { transform: translateX(-112px); } 32%, to { transform: translateX(0); } }
+  </style>
+  <rect width="300" height="48" rx="8" fill="#161b22"/>
+  <g fill="#e6edf3" font-family="monospace" font-size="14"><text x="16" y="29">draft</text><text x="233" y="29">inbox</text></g>
+  <path d="M76 24h142" stroke="#8493a3" stroke-dasharray="2 4"/>
+  <g class="mail" stroke="#7ee787" stroke-width="2"><rect x="188" y="16" width="24" height="16" rx="2" fill="#161b22"/><path d="m189 17 11 8 11-8" fill="none"/></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48" role="img" aria-labelledby="title">
+  <title id="title">From product idea to working software</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { .trace { animation: draw 5s ease-out infinite; } }
+    @keyframes draw { from { stroke-dashoffset: 100; } 32%, to { stroke-dashoffset: 0; } }
+  </style>
+  <rect width="300" height="48" rx="8" fill="#161b22"/>
+  <g fill="#e6edf3" font-family="monospace" font-size="14">
+    <text x="16" y="29">idea</text><text x="208" y="29">product</text>
+  </g>
+  <path class="trace" pathLength="100" stroke-dasharray="100" d="M66 24h24l10-10 15 20 14-14 8 4h53m-6-6 6 6-6 6" fill="none" stroke="#79c0ff" stroke-width="2"/>
+</svg>

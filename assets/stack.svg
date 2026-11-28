@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="54" viewBox="0 0 300 54" role="img" aria-labelledby="title">
+  <title id="title">Example stack: React UI, Node.js API, PostgreSQL database</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { .layer { animation: assemble 5s ease-out var(--delay, 0s) infinite backwards; } }
+    @keyframes assemble { from { transform: translateY(-7px); opacity: 0; } 10%, 80% { transform: translateY(0); opacity: 1; } to { opacity: 0; } }
+  </style>
+  <rect width="300" height="54" rx="8" fill="#161b22"/>
+  <g stroke-width="3" fill="none" stroke-linejoin="round">
+    <path class="layer" d="m18 34 21 9 21-9" stroke="#d2a8ff"/>
+    <path class="layer" d="m18 26 21 9 21-9" stroke="#7ee787" style="--delay:.3s"/>
+    <path class="layer" d="m18 18 21-9 21 9-21 9z" stroke="#79c0ff" style="--delay:.6s"/>
+  </g>
+  <text x="73" y="32" fill="#e6edf3" font-family="monospace" font-size="13">React / Node.js / PostgreSQL</text>
+</svg>
