@@ -9,6 +9,8 @@
 For 8+ years, I have built commercial software across web, mobile, and cloud: enterprise SaaS, CRM integrations, document platforms, and AI-powered products. JavaScript and TypeScript are my primary languages; I work across AWS, Google Cloud, Azure, and Firebase, and manage infrastructure with Terraform.
 
 I enjoy the early, messy part of a project: figuring out what to build and how it should fit together. I can then work across the frontend, backend, and infrastructure, and stay involved through deployment and support. I have also worked as a technical lead and mentored developers.
+My work includes integrating CRMs and external services, designing cloud infrastructure, and building AI-powered product capabilities and automation. I also create AI-assisted development workflows: using tools such as GitHub Copilot for investigation and implementation, and automating checks and reporting while reviewing results and retaining responsibility for technical decisions.
+
 
 ![A review sends a change back for refinement.](./assets/review.svg)
 
